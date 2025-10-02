@@ -1,0 +1,46 @@
+{
+  "opinions": [
+    {
+      "id": 1759437051123,
+      "votes": 1,
+      "userName": "Amit kumar verma",
+      "title": "React - For Frontend Developer",
+      "body": "The useFormState hook in React has been renamed to useActionState and is now the recommended approach for managing form state in conjunction with server actions. "
+    },
+    {
+      "id": 1759436731817,
+      "votes": -1,
+      "userName": "Amit kumar verma",
+      "title": "asdasdasdasd",
+      "body": "asdasdasdasdasdasdasdasdasd"
+    },
+    {
+      "id": 1759436583120,
+      "votes": 0,
+      "userName": "Amit kumar verma",
+      "title": "React is insane ",
+      "body": "I like to learn react and i gonna master it now"
+    },
+    {
+      "id": 1759435956172,
+      "votes": 0,
+      "userName": "Amit kumar verma",
+      "title": "React is great",
+      "body": "As i am learning it i like it and want to learn more and get a job as soon as possible"
+    },
+    {
+      "id": 1,
+      "userName": "Maximilian Schwarzmüller",
+      "title": "Do yourself a favor and learn React!",
+      "body": "React is an amazing JavaScript library!\n\nDespite all it's shortcomings.",
+      "votes": 0
+    },
+    {
+      "id": 2,
+      "userName": "Maximilian Schwarzmüller",
+      "title": "React has more depth than you might first think!",
+      "body": "React is a great library to learn, but it's not just about the basics. Dive deeper!\nFor example with this course!",
+      "votes": 0
+    }
+  ]
+}
